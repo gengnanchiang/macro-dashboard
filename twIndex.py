@@ -5043,7 +5043,7 @@ TRAIN_SAMPLE_DAYS = int(
         f"📚 樣本內訓練筆數 (總樣本 {DATA_WINDOW_DAYS} 筆)",
         min_value=60,
         max_value=DATA_WINDOW_DAYS - 10,
-        value=240,
+        value=270,
         step=10,
         help=f"自行設定樣本內訓練交易日數（範圍 60 ~ {DATA_WINDOW_DAYS - 10} 筆）；樣本外測試筆數將自動設為 {DATA_WINDOW_DAYS} - 樣本內筆數。",
     )
