@@ -5032,7 +5032,7 @@ auto_select_flag = feature_select_option.startswith("自動選取")
 stop_loss_option = st.sidebar.radio(
     "🛡️ 是否需停損設定 (純停損、不停利)",
     ["不需停損", "需停損 (優化自動設定最佳停損%)"],
-    index=0,  # 預設不需停損
+    index=1,  # 預設需停損
     help="預設為「需停損」：優化過程將自動於候選停損比例 (0.5% ~ 5.0%) 中搜尋使 3×3 九宮格目標分數最大之最佳停損百分比。",
 )
 enable_stop_loss_flag = stop_loss_option.startswith("需停損")
@@ -5074,14 +5074,14 @@ decay_choice = st.sidebar.selectbox(
 decay_half_life_val = decay_option_map[decay_choice]
 
 label_horizon_map = {
-    "3 日波段方向 (TXF Open t+3 > t) ⭐": 3,
+    "3 日波段方向 (TXF Open t+3 > t)": 3,
     "2 日波段方向 (TXF Open t+2 > t)": 2,
-    "1 日隔夜方向 (TXF Open t+1 > t，原版)": 1,
+    "1 日隔夜方向 (TXF Open t+1 > t，⭐)": 1,
 }
 label_horizon_choice = st.sidebar.selectbox(
     "🎯 訓練標籤波段週期 (Label Horizon)",
     options=list(label_horizon_map.keys()),
-    index=0,
+    index=2,
     help="設定模型應變數 y 的波段預測跨度：2~3 日波段方向可有效濾除單日雜訊，更貼合留倉波段策略。",
 )
 label_horizon_val = label_horizon_map[label_horizon_choice]
