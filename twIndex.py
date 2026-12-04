@@ -6862,11 +6862,11 @@ def main():
     if prev_ma60_bias == 0:
         dynamic_bull_range = (65, 80)
         dynamic_bear_range = (30, 45)
-        ma60_regime_label = "跌破季線 (ma60_bias == 0) → 調高多方門檻 (65~80%) / 放寬空方門檻 (30~45%)"
+        ma60_regime_label = "跌破季線 (ma60_bias == 0) → 調高多方門檻 (65-80%) / 放寬空方門檻 (30-45%)"
     else:
         dynamic_bull_range = (55, 70)
         dynamic_bear_range = (20, 35)
-        ma60_regime_label = "突破季線 (ma60_bias == 1) → 放寬多方門檻 (55~70%) / 調高空方門檻 (20~35%)"
+        ma60_regime_label = "突破季線 (ma60_bias == 1) → 放寬多方門檻 (55-70%) / 調高空方門檻 (20-35%)"
 
     joint_grid_summary_df = pd.DataFrame()
 
