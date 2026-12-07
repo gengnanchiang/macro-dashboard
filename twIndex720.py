@@ -7346,12 +7346,12 @@ def main():
     prev_ma60_bias = int(data.get("ma60_b", 0))
     if prev_ma60_bias == 0:
         dynamic_bull_range = (70, 85)
-        dynamic_bear_range = (30, 45)
-        ma60_regime_label = "跌破季線 (ma60_bias == 0) → 調高多方門檻 (70-85%) / 放寬空方門檻 (30-45%)"
+        dynamic_bear_range = (35, 50)
+        ma60_regime_label = "跌破季線 (ma60_bias == 0) → 調高多方門檻 (70-85%) / 放寬空方門檻 (35-50%)"
     else:
-        dynamic_bull_range = (55, 70)
+        dynamic_bull_range = (50, 65)
         dynamic_bear_range = (15, 30)
-        ma60_regime_label = "突破季線 (ma60_bias == 1) → 放寬多方門檻 (55-70%) / 調高空方門檻 (15-30%)"
+        ma60_regime_label = "突破季線 (ma60_bias == 1) → 放寬多方門檻 (50-65%) / 調高空方門檻 (15-30%)"
 
     run_auto_joint_opt = bool(auto_opt_decay_horizon and not use_fixed_weights)
     cand_decay_values = (
